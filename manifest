@@ -286,4 +286,4 @@ src.repo=https://github.com/genepattern/tfsites.VisualizeTFSitesOnSequences/
 taskDoc=
 taskType=Transcription factor analysis
 userid=ted
-version=Updated docker container to v18.0.
+version=Updated to tfsites docker container v20.1. PWM minimum score default changed to 0.8.
