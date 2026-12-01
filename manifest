@@ -10,7 +10,7 @@ fileFormat=
 language=any
 name=tfsites.VisualizeTFSitesOnSequences
 os=any
-job.docker.image=genepattern/tfsites\:19.1
+job.docker.image=genepattern/tfsites\:20.1
 
 p1_MODE=IN
 p1_TYPE=FILE
@@ -211,7 +211,7 @@ p14_value=
 
 p15_MODE=
 p15_TYPE=FLOAT
-p15_default_value=0.7
+p15_default_value=0.8
 p15_description=PWM score required to predict a binding site.
 p15_fileFormat=
 p15_flag=

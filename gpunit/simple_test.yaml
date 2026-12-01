@@ -7,7 +7,6 @@ module: tfsites.VisualizeTFSitesOnSequences
 params: 
     "DNA.sequences.to.annotate": "inputs/03-input_zrs-enhancer.tsv"
     "TF.affinity.information": "inputs/03-input_tf-information.tsv"
-    "batch.motif.input.file": "inputs/03-input_batch-pbx-pwms.txt"
     "TF.affinity.files": ["inputs/03-input_ets1-pbm.tsv","inputs/03-input_hoxa13-pbm.tsv"]
     "output.image.as.svg": "False"
     "PWM.binding.site.color": "grey"
@@ -20,6 +19,5 @@ assertions:
     jobStatus: success
     files: 
         03-input_zrs-enhancer_image_seq=ZRS_zoom=320-490.png: !!null
-        03-input_zrs-enhancer_table_seq=ZRS_zoom=320-490_batch-custom-pwm.tsv: !!null
-        03-input_zrs-enhancer_table_seq=ZRS_zoom=320-490_tf-info-table.tsv: !!null
+        03-input_zrs-enhancer_table_seq=ZRS_zoom=320-490.tsv: !!null
         stdout.txt: !!null
